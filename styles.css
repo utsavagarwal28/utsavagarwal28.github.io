@@ -10,6 +10,12 @@ nav{position:fixed;inset:0 0 auto 0;height:calc(var(--nav) + env(safe-area-inset
 .btn{display:inline-flex;gap:10px;align-items:center;justify-content:center;background:var(--ac);color:#fff;font:600 15px var(--sans);padding:13px 24px;border:0;border-radius:2px;cursor:pointer;min-height:44px}
 .btn:hover{background:#e0383d}.links .btn{padding:9px 18px;color:#fff;border:0;font-size:13px;min-height:40px}
 .burger{display:none;background:none;border:1px solid var(--bd);color:var(--tx);width:44px;height:44px;font-size:20px;cursor:pointer}
+/* Match the hero action to the navbar's full vs. collapsed states. */
+.hero-resume-link{display:none}
+@media(max-width:900px){
+  .hero-work-link{display:none}
+  .hero-resume-link{display:inline-flex}
+}
 @media(max-width:900px){.burger{display:block}.links{position:fixed;top:calc(var(--nav) + env(safe-area-inset-top,0px));left:0;right:0;background:#050708;flex-direction:column;align-items:stretch;padding:12px var(--pad) 24px;border-bottom:1px solid var(--bd);display:none}.links.open{display:flex}.links a{text-align:left;padding:14px 0;font-size:16px;border-bottom:1px solid var(--bd)}.links .btn{margin-top:12px}}
 .view{position:fixed;inset:calc(var(--nav) + env(safe-area-inset-top,0px)) 0 0 0;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior-y:contain;scroll-behavior:smooth;display:none}
 .view.on{display:block}
