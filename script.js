@@ -90,12 +90,12 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"){document.ge
 
   var projects = [
     { id:"enemy-ai", type:"Published asset", organization:"2 Dude Studios", title:"Enemy AI",
-      description:"Developing standalone and Photon Fusion-based multiplayer state machine systems to create modular enemy behaviors, enabling enemies to patrol, detect targets, chase players, and engage in combat.",
+      description:"Developed and published a modular enemy AI system for standalone and Photon Fusion multiplayer projects, built around a reusable finite-state machine and a no-code configurator.",
       points:[
-        "Modular state machines for single-player and multiplayer AI",
-        "Target detection using field of view, visibility, and distance checks",
-        "Reusable patrol, chase, and attack behaviors shared across both modes",
-        "Enemy configurator tool for creating enemy types and customizing their configurations"
+        "Built a finite-state machine with 5 core states: Patrol, Rush, Attack, Injured, and Death, shared across single-player and multiplayer",
+        "Combined field-of-view, visibility, and distance checks to drive Suspicious, Alerted, and Searching awareness substates",
+        "Used assembly definitions to make Photon Fusion optional, allowing the system to run standalone or networked",
+        "Created a no-code configurator for 4 enemy archetypes: Shooter, Wave, Boss, and Classic, with configurable stealth behavior"
       ],
       tags:["Unity","C#","State Machines","Photon Fusion 2","Enemy AI"],
       image:"assets/enemy-ai.webp", alt:"Enemy AI concept artwork", imageNote:"Concept artwork",
@@ -105,12 +105,12 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"){document.ge
       secondaryUrl:"https://2dudestudios.com/",
       secondaryLabel:"2 Dude Studios" },
     { id:"lbe-vr", type:"CLIENT PROJECT", typeNote:"(Visuals not shared due to client ownership)", organization:"2 Dude Studios", title:"LBE VR",
-      description:"Contributing to a location-based entertainment (LBE) multiplayer arena project, focusing on operator tools, arena configuration, networked gameplay, and enemy AI.",
+      description:"Contributed to a location-based multiplayer VR arena shooter for shared physical spaces, featuring team-vs-team PvP and co-op wave survival against networked AI enemies.",
       points:[
-        "Operator console and match management",
-        "Arena setup and configuration systems",
-        "Multiplayer integration using Photon Fusion",
-        "Networked enemy AI and combat systems"
+        "Supported 1,300+ players across ~500 matches at two venues in its first six weeks, averaging 5 players per match with 67+ hours of live play",
+        "Built the operator console and arena setup tools used by non-technical venue staff to start, run, and reset matches",
+        "Structured sessions around explicit match states, separating the session lifecycle from gameplay and supporting operator-controlled start, active play, and reset",
+        "Owned Photon Fusion match flow, player management, and spawning for up to 8 players sharing one physical play space"
       ],
       tags:["Unity","C#","Photon Fusion","VR","AI"],
       image:"assets/lbe-vr.webp", alt:"LBE VR illustrative artwork", imageNote:"Illustrative concept art",
